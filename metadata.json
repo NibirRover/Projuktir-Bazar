@@ -1,0 +1,6 @@
+{
+  "name": "Projukti — প্রযুক্তি Electronics Store",
+  "description": "Modern bilingual (Bangla & English) electronics storefront featuring curated gadgets, interactive filtering, full product detail pages, and a slide-over cart with COD, bKash, and Nagad checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,731 @@
+<!DOCTYPE html><html lang="bn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sony WH-1000XM5 — প্রযুক্তি | Projukti</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e270d6a2c6631f13===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'success': '#006A63',
+        'warning': '#B45309',
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EED5CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E3',
+        'light-surface-container-high': '#FCE3DB',
+        'light-surface-container-highest': '#F7DDD6',
+        'light-on-surface': '#261814',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#3C2D28',
+        'light-inverse-on-surface': '#FFEDE8',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100C',
+        'dark-on-background': '#F7DDD6',
+        'dark-surface': '#1D100C',
+        'dark-surface-dim': '#1D100C',
+        'dark-surface-bright': '#463631',
+        'dark-surface-container-lowest': '#170B08',
+        'dark-surface-container-low': '#261814',
+        'dark-surface-container': '#2A1C18',
+        'dark-surface-container-high': '#352722',
+        'dark-surface-container-highest': '#41312C',
+        'dark-on-surface': '#F7DDD6',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#F7DDD6',
+        'dark-inverse-on-surface': '#3C2D28',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Noto Sans Bengali"', 'sans-serif'],
+        'label': ['"Noto Sans Bengali"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-xs px-page-margin">
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <p class="font-label text-label-sm" data-design-text-token="label-sm" data-i18n="promoBar">
+          সারা বাংলাদেশে ৪৮ ঘণ্টায় ফাস্ট ডেলিভারি • প্রতিটি পণ্যে ১২ মাসের অফিশিয়াল ওয়ারেন্টি
+        </p>
+        <span class="font-mono text-mono-sm" data-design-text-token="mono-sm" data-i18n="hotline">হটলাইন: 09612-800900</span>
+      </div>
+    </div>
+
+    <!-- Sticky Header (Shell Parity with Home Desktop) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md lg:gap-gutter-xl">
+        <!-- Brand -->
+        <a href="../home-desktop/ProjuktiHomeDesktop.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bolt</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm" data-i18n="brandName">প্রযুক্তি</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-i18n="brandSub">ইলেকট্রনিক্স হাব</span>
+          </div>
+        </a>
+
+        <!-- Searchbar (from Component Kit: searchbar-standard) -->
+        <form id="search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault()" class="order-3 lg:order-2 flex items-center w-full lg:w-auto lg:flex-1 lg:max-w-xl bg-light-surface-container-lowest border border-light-outline-variant rounded px-gutter-md py-gutter-xs focus-within:border-light-primary focus-within:ring-1 focus-within:ring-light-primary transition-colors duration-state-change">
+          <input id="search-input" type="search" aria-label="Search products" placeholder="ল্যাপটপ, হেডফোন, স্মার্টফোন খুঁজুন..." class="w-full bg-transparent border-0 text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:ring-0 p-gutter-xs">
+          <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-primary p-gutter-xs transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">search</span>
+          </button>
+        </form>
+
+        <!-- Actions: Language Switcher + Cart -->
+        <div class="order-2 lg:order-3 flex items-center gap-gutter-sm lg:gap-gutter-md shrink-0">
+          <div class="inline-flex items-center bg-light-surface-container-low border border-light-outline-variant rounded-full p-gutter-xs" role="group" aria-label="Language switcher">
+            <button id="lang-bn" type="button" onclick="setLang(&#39;bn&#39;)" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-md">বাংলা</span>
+            </button>
+            <button id="lang-en" type="button" onclick="setLang(&#39;en&#39;)" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-md">EN</span>
+            </button>
+          </div>
+
+          <button id="cart-open-btn" type="button" onclick="openCart()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-md lg:px-gutter-lg py-gutter-sm rounded hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg" data-i18n="cartBtn">কার্ট</span>
+            <span id="cart-count-badge" class="inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Product Detail Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-section">
+
+      <!-- Breadcrumb & Back Link -->
+      <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface-variant">
+        <a href="../home-desktop/ProjuktiHomeDesktop.html" class="inline-flex items-center gap-gutter-xs hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md" data-i18n="breadHome">হোম</span>
+        </a>
+        <span>/</span>
+        <span data-design-text-token="label-md" data-i18n="breadCat">অডিও ও হেডফোন</span>
+        <span>/</span>
+        <span class="text-light-on-surface" data-design-text-token="label-md">Sony WH-1000XM5</span>
+      </nav>
+
+      <!-- Product Hero Split -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Gallery -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg">
+            <img id="main-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC1Zu2QCGMtpL7o-J469mqwOC9e-ovlkgkGauHYbqgldZERMdsUlPqSCoGpxandm_2rNKx7HSJmmoZ-zUy1DRStJ02w8ONXAMRAh-R1Qt1JoBGgq4qEGo8wey2pxGOB6bFJBEpJRcwQ96WdE2G_5_CVjDFOkbzYowwGXzxqChx6yDjpPm1aTrN_t9ria8spOuQcvhO04uZx8HO6aXCyTSgHwigu8oZbvXNkkt8nTDT0U5Rt4p7OevOhPj4" alt="Sony WH-1000XM5 Wireless Headphones" class="w-full aspect-square object-cover rounded bg-light-surface-container-low" data-stitch-original-src="5463db45ca68d05b===../../images/prod_headphones.jpg">
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-md">
+            <button type="button" onclick="swapGallery(&#39;../../images/prod_headphones.jpg&#39;, this)" class="gallery-thumb border-2 border-light-primary rounded p-gutter-xs bg-light-surface-container-lowest overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1Zu2QCGMtpL7o-J469mqwOC9e-ovlkgkGauHYbqgldZERMdsUlPqSCoGpxandm_2rNKx7HSJmmoZ-zUy1DRStJ02w8ONXAMRAh-R1Qt1JoBGgq4qEGo8wey2pxGOB6bFJBEpJRcwQ96WdE2G_5_CVjDFOkbzYowwGXzxqChx6yDjpPm1aTrN_t9ria8spOuQcvhO04uZx8HO6aXCyTSgHwigu8oZbvXNkkt8nTDT0U5Rt4p7OevOhPj4" alt="Front studio view" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="5463db45ca68d05b===../../images/prod_headphones.jpg">
+            </button>
+            <button type="button" onclick="swapGallery(&#39;../../images/hero_tech_setup.jpg&#39;, this)" class="gallery-thumb border border-light-outline-variant rounded p-gutter-xs bg-light-surface-container-lowest overflow-hidden hover:border-light-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6WBiXYJhiiwuzAJeVIwORVzWJfXYJ703g8SNMTOEMC9HpOSAb6CaQNGj4Cio_m-lbp9L49uoNKq3gRRA5qswZvHUJzbT5gCTaYhotRPX6_v8ybU0hTkrWL-tVxtga-ByOpK9DATVa_I8f8fGQooOPLRxRUfwieGMVYaXGMfM6JY_dChTN88IWwGoLW8gx6qTVUZQMuGr5asy83jpycLX1qrgXaYdOVUec_Y2kzqNnjp0tPhjlNJnxkw" alt="Desk lifestyle view" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="2223763d54de0fab===../../images/hero_tech_setup.jpg">
+            </button>
+            <button type="button" onclick="swapGallery(&#39;../../images/prod_earbuds.jpg&#39;, this)" class="gallery-thumb border border-light-outline-variant rounded p-gutter-xs bg-light-surface-container-lowest overflow-hidden hover:border-light-primary">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDe6byTpDKEEmeWGl89J7OKXfeyLn2lS5x_uxIpLBk9u3y644OUQihVI_VDtbdbrQ0eOC3opN9mtkssyOpZy4Ypb3yUDTXP5wHPlhIGO3j_sHCRUD1J_fZbkX4Vsic67y3x5xXdb_adezFVlwEgX-lL6m00fKDhjWeBW0P0qTrB5qCl1PEGu39y9YM3L8W7QjlK-6U9njuQVr8LHH6Rx7iw6oFABuUqqDZvozE760KE-9muZvSCbA" alt="Companion audio gear" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="67e6063ebf4bea4c===../../images/prod_earbuds.jpg">
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Product Info & Purchase Actions -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md" data-i18n="inStockBadge">
+              স্টকে আছে • অফিশিয়াল স্টক
+            </span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SKU: SNY-XM5-BLK</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg" data-i18n="prodTitle">
+              Sony WH-1000XM5 ওয়্যারলেস ANC হেডফোন
+            </h1>
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">
+                <span class="material-symbols-outlined text-body-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-i18n="ratingText">৪.৯ (১২৮টি রিভিউ)</span>
+              </span>
+              <span class="text-light-outline-variant">•</span>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md" data-i18n="brandTag">Sony Official</span>
+            </div>
+          </div>
+
+          <!-- Pricing -->
+          <div class="flex flex-wrap items-baseline gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md">
+            <span class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg" data-i18n="priceCurrent">৳৩৪,৯০০</span>
+            <span class="font-body text-body-lg text-light-on-surface-variant line-through tabular-nums" data-design-text-token="body-lg" data-i18n="priceOld">৳৩৮,৫০০</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm" data-design-text-token="label-sm" data-i18n="saveBadge">৯% ছাড়</span>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="prodSummary">
+            অষ্টম-জেনারেশনের ডুয়াল প্রসেসর ও ৮টি মাইক্রোফোনের সাহায্যে ইন্ডাস্ট্রি-লিডিং নয়েজ ক্যানসেলেশন। এক চার্জে ৩০ ঘণ্টা ব্যাটারি এবং মাল্টিপয়েন্ট ব্লুটুথ কানেক্টিভিটি।
+          </p>
+
+          <!-- Color Variant Selector -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">
+              <span data-i18n="colorLabel">রং নির্বাচন করুন:</span>
+              <span id="selected-color-name" class="text-light-primary">ম্যাট ব্ল্যাক</span>
+            </span>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="selectColor(&#39;ম্যাট ব্ল্যাক&#39;, &#39;Matte Black&#39;, this)" class="color-chip px-gutter-md py-gutter-xs rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">
+                <span data-design-text-token="label-md" data-i18n="colorBlack">ম্যাট ব্ল্যাক</span>
+              </button>
+              <button type="button" onclick="selectColor(&#39;প্ল্যাটিনাম সিলভার&#39;, &#39;Platinum Silver&#39;, this)" class="color-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary font-label text-label-md">
+                <span data-design-text-token="label-md" data-i18n="colorSilver">প্ল্যাটিনাম সিলভার</span>
+              </button>
+              <button type="button" onclick="selectColor(&#39;মিডনাইট ব্লু&#39;, &#39;Midnight Blue&#39;, this)" class="color-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary font-label text-label-md">
+                <span data-design-text-token="label-md" data-i18n="colorBlue">মিডনাইট ব্লু</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quantity + Action Buttons -->
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <div class="inline-flex items-center border border-light-outline-variant rounded bg-light-surface-container-low">
+              <button type="button" onclick="changeDetailQty(-1)" aria-label="Decrease quantity" class="w-10 h-11 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">−</button>
+              <span id="detail-qty" class="w-10 text-center font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">১</span>
+              <button type="button" onclick="changeDetailQty(1)" aria-label="Increase quantity" class="w-10 h-11 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">+</button>
+            </div>
+
+            <button type="button" onclick="addDetailToCart(false)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-md rounded hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg" data-i18n="addToCart">কার্টে যোগ করুন</span>
+            </button>
+
+            <button type="button" onclick="addDetailToCart(true)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-secondary text-light-on-secondary font-label text-label-lg px-gutter-lg py-gutter-md rounded hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-lg" data-i18n="buyNow">এখনই কিনুন</span>
+            </button>
+          </div>
+
+          <!-- Assurance Row -->
+          <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-lg text-light-secondary" aria-hidden="true">verified_user</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-i18n="assure1">১২ মাস ওয়ারেন্টি</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-lg text-light-secondary" aria-hidden="true">local_shipping</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-i18n="assure2">২৪ ঘণ্টায় ডেলিভারি</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-lg text-light-secondary" aria-hidden="true">autorenew</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-i18n="assure3">৭ দিনের রিপ্লেসমেন্ট</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tabbed Details: Specs / Reviews / Warranty -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-md" role="tablist">
+          <button id="tab-btn-specs" type="button" role="tab" aria-selected="true" onclick="switchTab(&#39;specs&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md">
+            <span data-design-text-token="label-md" data-i18n="tabSpecs">টেকনিক্যাল স্পেসিফিকেশন</span>
+          </button>
+          <button id="tab-btn-reviews" type="button" role="tab" aria-selected="false" onclick="switchTab(&#39;reviews&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md">
+            <span data-design-text-token="label-md" data-i18n="tabReviews">ক্রেতাদের রিভিউ (১২৮)</span>
+          </button>
+          <button id="tab-btn-warranty" type="button" role="tab" aria-selected="false" onclick="switchTab(&#39;warranty&#39;)" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md">
+            <span data-design-text-token="label-md" data-i18n="tabWarranty">ওয়ারেন্টি ও ডেলিভারি</span>
+          </button>
+        </div>
+
+        <!-- Specs Panel -->
+        <div id="panel-specs" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="flex justify-between border-b border-light-outline-variant py-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md" data-i18n="specDriverLbl">ড্রাইভার ইউনিট</span>
+            <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">30mm Carbon Fiber</span>
+          </div>
+          <div class="flex justify-between border-b border-light-outline-variant py-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md" data-i18n="specAncLbl">নয়েজ ক্যানসেলেশন</span>
+            <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Dual Processor QN1 + V1 (8 Mics)</span>
+          </div>
+          <div class="flex justify-between border-b border-light-outline-variant py-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md" data-i18n="specBatLbl">ব্যাটারি লাইফ</span>
+            <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">30 hrs (ANC On) / 40 hrs (Off)</span>
+          </div>
+          <div class="flex justify-between border-b border-light-outline-variant py-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md" data-i18n="specBtLbl">ব্লুটুথ ও কোডেক</span>
+            <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Bluetooth 5.2 • LDAC, AAC, SBC</span>
+          </div>
+          <div class="flex justify-between border-b border-light-outline-variant py-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md" data-i18n="specChargeLbl">ফাস্ট চার্জিং</span>
+            <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">USB-C PD (3 min = 3 hrs)</span>
+          </div>
+          <div class="flex justify-between border-b border-light-outline-variant py-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md" data-i18n="specWeightLbl">ওজন</span>
+            <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">250g (Foldable Carry Case)</span>
+          </div>
+        </div>
+
+        <!-- Reviews Panel -->
+        <div id="panel-reviews" hidden class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">রাফিউজ্জামান, ঢাকা</span>
+              <span class="font-mono text-mono-sm text-light-primary">5.0 ★</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="rev1">ট্রাফিক ও অফিসের কোলাহল পুরোপুরি বন্ধ করে দেয়। একদিনের মধ্যেই ডেলিভারি পেয়েছি।</p>
+          </article>
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">নুসরাত জাহান, চট্টগ্রাম</span>
+              <span class="font-mono text-mono-sm text-light-primary">5.0 ★</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="rev2">অরিজিনাল সিলড বক্স এবং সাউন্ড কোয়ালিটি অসাধারণ। মাল্টিপয়েন্ট ফিচার খুব কাজের।</p>
+          </article>
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">সাকিব হাসান, সিলেট</span>
+              <span class="font-mono text-mono-sm text-light-primary">4.8 ★</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="rev3">দীর্ঘ সময় পরে থাকলেও কানে ব্যথা হয় না। ব্যাটারি ব্যাকআপ সত্যিই চমৎকার।</p>
+          </article>
+        </div>
+
+        <!-- Warranty Panel -->
+        <div id="panel-warranty" hidden class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+          <p data-design-text-token="body-md" data-i18n="war1">• প্রতিটি পণ্যে ১২ মাসের অফিশিয়াল ব্র্যান্ড ওয়ারেন্টি ও ইনভয়েস প্রদান করা হয়।</p>
+          <p data-design-text-token="body-md" data-i18n="war2">• ঢাকা মেট্রো এলাকায় ২৪ ঘণ্টার মধ্যে হোম ডেলিভারি (চার্জ ৳৬০) এবং সারা দেশে ৪৮ ঘণ্টায় কুরিয়ার ডেলিভারি।</p>
+          <p data-design-text-token="body-md" data-i18n="war3">• পণ্য গ্রহণের ৭ দিনের মধ্যে ম্যানুফ্যাকচারিং ত্রুটি পাওয়া গেলে বিনামূল্যে রিপ্লেসমেন্ট।</p>
+        </div>
+      </section>
+
+      <!-- Related Products -->
+      <section class="flex flex-col gap-gutter-lg">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md" data-i18n="relatedTitle">সম্পর্কিত আরও পণ্য</h2>
+        <div id="related-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl items-stretch"></div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant py-gutter-xl px-page-margin mt-section">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm" data-i18n="footerBrand">প্রযুক্তি (Projukti Electronics)</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="footerCopy">© ২০২৬ প্রযুক্তি। সর্বস্বত্ব সংরক্ষিত।</span>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-i18n="footerAddr">বনানী, ঢাকা ১২১৩ • support@projukti.bd</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Slide-Over Cart & Checkout Drawer -->
+  <div id="cart-drawer" hidden class="fixed inset-0 z-50 flex justify-end bg-light-on-surface/40">
+    <aside class="bg-light-surface-container-lowest border-l border-light-outline-variant w-full max-w-md min-h-screen flex flex-col justify-between p-gutter-xl overflow-y-auto">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md" data-i18n="cartTitle">শপিং কার্ট ও অর্ডার</h3>
+          <button type="button" onclick="closeCart()" aria-label="Close cart" class="inline-flex items-center justify-center w-10 h-10 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="cart-items-list" class="flex flex-col gap-gutter-md"></div>
+
+        <div id="checkout-section" class="flex flex-col gap-gutter-md border-t border-light-outline-variant pt-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs bg-light-surface-container-low rounded p-gutter-md">
+            <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+              <span data-design-text-token="body-md" data-i18n="subtotalLabel">সাবটোটাল</span>
+              <span id="cart-subtotal" class="tabular-nums">৳০</span>
+            </div>
+            <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+              <span data-design-text-token="body-md" data-i18n="deliveryLabel">ডেলিভারি চার্জ</span>
+              <span id="cart-delivery" class="tabular-nums">৳৬০</span>
+            </div>
+            <div class="flex justify-between font-headline text-headline-sm text-light-on-surface border-t border-light-outline-variant pt-gutter-xs mt-gutter-xs">
+              <span data-design-text-token="headline-sm" data-i18n="totalLabel">মোট</span>
+              <span id="cart-total" class="text-light-primary tabular-nums">৳০</span>
+            </div>
+          </div>
+
+          <form id="order-form" onsubmit="submitOrder(event)" class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="cust-name" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md" data-i18n="nameLabel">আপনার নাম</label>
+              <input id="cust-name" type="text" required placeholder="যেমন: তানভীর আহমেদ" class="bg-light-surface-container-lowest border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="cust-phone" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md" data-i18n="phoneLabel">মোবাইল নম্বর</label>
+              <input id="cust-phone" type="tel" required placeholder="017XXXXXXXX" class="bg-light-surface-container-lowest border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="cust-addr" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md" data-i18n="addrLabel">ডেলিভারি ঠিকানা</label>
+              <input id="cust-addr" type="text" required placeholder="বাসা, রোড, এলাকা, শহর" class="bg-light-surface-container-lowest border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="pay-method" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md" data-i18n="payLabel">পেমেন্ট মাধ্যম</label>
+              <select id="pay-method" class="bg-light-surface-container-lowest border border-light-outline-variant rounded px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="cod" data-i18n-opt="payCod">ক্যাশ অন ডেলিভারি (COD)</option>
+                <option value="bkash" data-i18n-opt="payBkash">বিকাশ (bKash)</option>
+                <option value="nagad" data-i18n-opt="payNagad">নগদ (Nagad)</option>
+              </select>
+            </div>
+            <button type="submit" class="w-full bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-md rounded hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" data-i18n="confirmOrderBtn">অর্ডার নিশ্চিত করুন</span>
+            </button>
+          </form>
+        </div>
+
+        <div id="order-success" hidden class="bg-light-secondary-container text-light-on-secondary-container rounded-md p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+          <span class="material-symbols-outlined text-display-lg" aria-hidden="true">task_alt</span>
+          <h4 class="font-headline text-headline-md" data-design-text-token="headline-md" data-i18n="orderSuccessTitle">অর্ডার সফলভাবে সম্পন্ন হয়েছে!</h4>
+          <p class="font-body text-body-md" data-design-text-token="body-md" data-i18n="orderSuccessDesc">আপনার অর্ডার আইডি: #PRJ-2026-481। শীঘ্রই আমাদের প্রতিনিধি আপনার সাথে যোগাযোগ করবেন।</p>
+          <button type="button" onclick="resetAfterOrder()" class="bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded">
+            <span data-design-text-token="label-lg" data-i18n="continueShopBtn">কেনাকাটা চালিয়ে যান</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script data-stitch-original-script="67e6063ebf4bea4c===../../images/prod_earbuds.jpg|||8191cd770f0d8e6f===../../images/prod_smartwatch.jpg|||7c8f0761346ffeee===../../images/prod_keyboard.jpg|||06df0a6c38057ece===../../images/prod_laptop.jpg|||5463db45ca68d05b===../../images/prod_headphones.jpg|||67e6063ebf4bea4c===../../images/prod_earbuds.jpg|||8191cd770f0d8e6f===../../images/prod_smartwatch.jpg|||7c8f0761346ffeee===../../images/prod_keyboard.jpg|||06df0a6c38057ece===../../images/prod_laptop.jpg">
+    const RELATED = [
+      { id: 'eara', price: 11200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDe6byTpDKEEmeWGl89J7OKXfeyLn2lS5x_uxIpLBk9u3y644OUQihVI_VDtbdbrQ0eOC3opN9mtkssyOpZy4Ypb3yUDTXP5wHPlhIGO3j_sHCRUD1J_fZbkX4Vsic67y3x5xXdb_adezFVlwEgX-lL6m00fKDhjWeBW0P0qTrB5qCl1PEGu39y9YM3L8W7QjlK-6U9njuQVr8LHH6Rx7iw6oFABuUqqDZvozE760KE-9muZvSCbA', bn: { name: 'Nothing Ear (a) ANC', short: '৪৫dB ANC • ৪২.৫ ঘণ্টা' }, en: { name: 'Nothing Ear (a) ANC', short: '45dB ANC • 42.5h Total' } },
+      { id: 'watch2', price: 8990, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDR79mfZ8KJfe8zUEpjDj97t8rpGDPtYT6Y6ReMai4xhfav9704kQwUv8JuROWTUeRLPJVMYV0Fh1BaMXqAP2JxiS6I0M7pk8ICZZgTKxNs9i44xwXzdtiMTq-ItDDBsvefPCSN9m4a6MhqVh6zGyJOfOcatEHB1_NKSdww_-e-ayrg90R8-XCoPXUrIZIJh-fmNYu0FH8GqPHRREhgmk9zjcY0LZz9YSx25gdk3GmliZC2A1a-i2jqlQ', bn: { name: 'Projukti Pulse Watch 2', short: 'AMOLED • ১০ দিন ব্যাটারি' }, en: { name: 'Projukti Pulse Watch 2', short: 'AMOLED • 10d Battery' } },
+      { id: 'k2pro', price: 9500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAlS49cfsK0V97zNX-z7QTnw3DbDFMQriXsl3g9EkdfIJCvzoA6jhuYc99VIqyRFhtxDF1oEuYQK9pj1XFDyh2pfbJw2wBnZy5gfhNVhfibf_wwgGoPRxKB-CU-qS_F_pSEQoQtFp8LQteAFUTDk9OaJo0c5DGIsAmQmAcGXaeZoKw0F0YMH0WIl3OJNIJv3MEGDDI6QftfqLhscLYA4GnmljJu-0H1bfz5x9jR89SJE7YX1ofRRokc', bn: { name: 'Keychron K2 Pro 75%', short: 'হট-সোয়াপেবল • ওয়্যারলেস' }, en: { name: 'Keychron K2 Pro 75%', short: 'Hot-Swap • Wireless' } },
+      { id: 'macbook', price: 138000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAeDc0_jEihgJ-gG1NzYt98V2yC8SM068FC_2XWdWrL7OZN031qEHBipeuSGs11Hk6zWqjSmFMg1i8mhzB6ZytAWLCLmCA2J-XMq1_NcT4csUhRPc2sMwSjrw7NEjo3u-0kDbCrtzcG7j6K8zKZJTsW8kY1dt-nPF_LBd71t9UON9bCop1zEb-8C3F4gCwVgVx7z-PdmyQpfFCplm82lWK-jU_QCEGsiZrJCT3E3-tLcGgUTYi6', bn: { name: 'MacBook Air M3 (13.6")', short: 'Apple M3 • ১৬GB RAM' }, en: { name: 'MacBook Air M3 (13.6")', short: 'Apple M3 • 16GB RAM' } }
+    ];
+
+    const CATALOG_ITEMS = {
+      xm5: { price: 34900, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC1Zu2QCGMtpL7o-J469mqwOC9e-ovlkgkGauHYbqgldZERMdsUlPqSCoGpxandm_2rNKx7HSJmmoZ-zUy1DRStJ02w8ONXAMRAh-R1Qt1JoBGgq4qEGo8wey2pxGOB6bFJBEpJRcwQ96WdE2G_5_CVjDFOkbzYowwGXzxqChx6yDjpPm1aTrN_t9ria8spOuQcvhO04uZx8HO6aXCyTSgHwigu8oZbvXNkkt8nTDT0U5Rt4p7OevOhPj4', bn: 'Sony WH-1000XM5 হেডফোন', en: 'Sony WH-1000XM5 Headphones' },
+      eara: { price: 11200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDe6byTpDKEEmeWGl89J7OKXfeyLn2lS5x_uxIpLBk9u3y644OUQihVI_VDtbdbrQ0eOC3opN9mtkssyOpZy4Ypb3yUDTXP5wHPlhIGO3j_sHCRUD1J_fZbkX4Vsic67y3x5xXdb_adezFVlwEgX-lL6m00fKDhjWeBW0P0qTrB5qCl1PEGu39y9YM3L8W7QjlK-6U9njuQVr8LHH6Rx7iw6oFABuUqqDZvozE760KE-9muZvSCbA', bn: 'Nothing Ear (a) ANC', en: 'Nothing Ear (a) ANC' },
+      watch2: { price: 8990, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDR79mfZ8KJfe8zUEpjDj97t8rpGDPtYT6Y6ReMai4xhfav9704kQwUv8JuROWTUeRLPJVMYV0Fh1BaMXqAP2JxiS6I0M7pk8ICZZgTKxNs9i44xwXzdtiMTq-ItDDBsvefPCSN9m4a6MhqVh6zGyJOfOcatEHB1_NKSdww_-e-ayrg90R8-XCoPXUrIZIJh-fmNYu0FH8GqPHRREhgmk9zjcY0LZz9YSx25gdk3GmliZC2A1a-i2jqlQ', bn: 'Projukti Pulse Watch 2', en: 'Projukti Pulse Watch 2' },
+      k2pro: { price: 9500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAlS49cfsK0V97zNX-z7QTnw3DbDFMQriXsl3g9EkdfIJCvzoA6jhuYc99VIqyRFhtxDF1oEuYQK9pj1XFDyh2pfbJw2wBnZy5gfhNVhfibf_wwgGoPRxKB-CU-qS_F_pSEQoQtFp8LQteAFUTDk9OaJo0c5DGIsAmQmAcGXaeZoKw0F0YMH0WIl3OJNIJv3MEGDDI6QftfqLhscLYA4GnmljJu-0H1bfz5x9jR89SJE7YX1ofRRokc', bn: 'Keychron K2 Pro 75%', en: 'Keychron K2 Pro 75%' },
+      macbook: { price: 138000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAeDc0_jEihgJ-gG1NzYt98V2yC8SM068FC_2XWdWrL7OZN031qEHBipeuSGs11Hk6zWqjSmFMg1i8mhzB6ZytAWLCLmCA2J-XMq1_NcT4csUhRPc2sMwSjrw7NEjo3u-0kDbCrtzcG7j6K8zKZJTsW8kY1dt-nPF_LBd71t9UON9bCop1zEb-8C3F4gCwVgVx7z-PdmyQpfFCplm82lWK-jU_QCEGsiZrJCT3E3-tLcGgUTYi6', bn: 'MacBook Air M3 (13.6")', en: 'MacBook Air M3 (13.6")' }
+    };
+
+    const I18N = {
+      bn: {
+        promoBar: 'সারা বাংলাদেশে ৪৮ ঘণ্টায় ফাস্ট ডেলিভারি • প্রতিটি পণ্যে ১২ মাসের অফিশিয়াল ওয়ারেন্টি',
+        hotline: 'হটলাইন: 09612-800900',
+        brandName: 'প্রযুক্তি', brandSub: 'ইলেকট্রনিক্স হাব',
+        searchPlaceholder: 'ল্যাপটপ, হেডফোন, স্মার্টফোন খুঁজুন...', cartBtn: 'কার্ট',
+        breadHome: 'হোম', breadCat: 'অডিও ও হেডফোন',
+        inStockBadge: 'স্টকে আছে • অফিশিয়াল স্টক',
+        prodTitle: 'Sony WH-1000XM5 ওয়্যারলেস ANC হেডফোন',
+        ratingText: '৪.৯ (১২৮টি রিভিউ)', brandTag: 'Sony Official',
+        priceCurrent: '৳৩৪,৯০০', priceOld: '৳৩৮,৫০০', saveBadge: '৯% ছাড়',
+        prodSummary: 'অষ্টম-জেনারেশনের ডুয়াল প্রসেসর ও ৮টি মাইক্রোফোনের সাহায্যে ইন্ডাস্ট্রি-লিডিং নয়েজ ক্যানসেলেশন। এক চার্জে ৩০ ঘণ্টা ব্যাটারি এবং মাল্টিপয়েন্ট ব্লুটুথ কানেক্টিভিটি।',
+        colorLabel: 'রং নির্বাচন করুন:', colorBlack: 'ম্যাট ব্ল্যাক', colorSilver: 'প্ল্যাটিনাম সিলভার', colorBlue: 'মিডনাইট ব্লু',
+        addToCart: 'কার্টে যোগ করুন', buyNow: 'এখনই কিনুন',
+        assure1: '১২ মাস ওয়ারেন্টি', assure2: '২৪ ঘণ্টায় ডেলিভারি', assure3: '৭ দিনের রিপ্লেসমেন্ট',
+        tabSpecs: 'টেকনিক্যাল স্পেসিফিকেশন', tabReviews: 'ক্রেতাদের রিভিউ (১২৮)', tabWarranty: 'ওয়ারেন্টি ও ডেলিভারি',
+        specDriverLbl: 'ড্রাইভার ইউনিট', specAncLbl: 'নয়েজ ক্যানসেলেশন', specBatLbl: 'ব্যাটারি লাইফ',
+        specBtLbl: 'ব্লুটুথ ও কোডেক', specChargeLbl: 'ফাস্ট চার্জিং', specWeightLbl: 'ওজন',
+        rev1: 'ট্রাফিক ও অফিসের কোলাহল পুরোপুরি বন্ধ করে দেয়। একদিনের মধ্যেই ডেলিভারি পেয়েছি।',
+        rev2: 'অরিজিনাল সিলড বক্স এবং সাউন্ড কোয়ালিটি অসাধারণ। মাল্টিপয়েন্ট ফিচার খুব কাজের।',
+        rev3: 'দীর্ঘ সময় পরে থাকলেও কানে ব্যথা হয় না। ব্যাটারি ব্যাকআপ সত্যিই চমৎকার।',
+        war1: '• প্রতিটি পণ্যে ১২ মাসের অফিশিয়াল ব্র্যান্ড ওয়ারেন্টি ও ইনভয়েস প্রদান করা হয়।',
+        war2: '• ঢাকা মেট্রো এলাকায় ২৪ ঘণ্টার মধ্যে হোম ডেলিভারি (চার্জ ৳৬০) এবং সারা দেশে ৪৮ ঘণ্টায় কুরিয়ার ডেলিভারি।',
+        war3: '• পণ্য গ্রহণের ৭ দিনের মধ্যে ম্যানুফ্যাকচারিং ত্রুটি পাওয়া গেলে বিনামূল্যে রিপ্লেসমেন্ট।',
+        relatedTitle: 'সম্পর্কিত আরও পণ্য',
+        footerBrand: 'প্রযুক্তি (Projukti Electronics)', footerCopy: '© ২০২৬ প্রযুক্তি। সর্বস্বত্ব সংরক্ষিত।', footerAddr: 'বনানী, ঢাকা ১২১৩ • support@projukti.bd',
+        cartTitle: 'শপিং কার্ট ও অর্ডার', subtotalLabel: 'সাবটোটাল', deliveryLabel: 'ডেলিভারি চার্জ', totalLabel: 'মোট',
+        nameLabel: 'আপনার নাম', phoneLabel: 'মোবাইল নম্বর', addrLabel: 'ডেলিভারি ঠিকানা', payLabel: 'পেমেন্ট মাধ্যম',
+        payCod: 'ক্যাশ অন ডেলিভারি (COD)', payBkash: 'বিকাশ (bKash)', payNagad: 'নগদ (Nagad)',
+        confirmOrderBtn: 'অর্ডার নিশ্চিত করুন', orderSuccessTitle: 'অর্ডার সফলভাবে সম্পন্ন হয়েছে!',
+        orderSuccessDesc: 'আপনার অর্ডার আইডি: #PRJ-2026-481। শীঘ্রই আমাদের প্রতিনিধি আপনার সাথে যোগাযোগ করবেন।',
+        continueShopBtn: 'কেনাকাটা চালিয়ে যান', emptyCartMsg: 'আপনার কার্টটি এখন খালি।'
+      },
+      en: {
+        promoBar: '48-hour nationwide delivery • 12-month official warranty on every device',
+        hotline: 'Hotline: 09612-800900',
+        brandName: 'Projukti', brandSub: 'Electronics Hub',
+        searchPlaceholder: 'Search laptops, headphones, phones...', cartBtn: 'Cart',
+        breadHome: 'Home', breadCat: 'Audio & Headphones',
+        inStockBadge: 'In Stock • Official Unit',
+        prodTitle: 'Sony WH-1000XM5 Wireless ANC Headphones',
+        ratingText: '4.9 (128 Reviews)', brandTag: 'Sony Official',
+        priceCurrent: '৳34,900', priceOld: '৳38,500', saveBadge: 'Save 9%',
+        prodSummary: 'Industry-leading noise cancellation powered by dual processors and 8 microphones. Enjoy 30 hours of battery life and seamless multipoint Bluetooth pairing.',
+        colorLabel: 'Select Finish:', colorBlack: 'Matte Black', colorSilver: 'Platinum Silver', colorBlue: 'Midnight Blue',
+        addToCart: 'Add to Cart', buyNow: 'Buy Now',
+        assure1: '12-Month Warranty', assure2: '24h Dhaka Delivery', assure3: '7-Day Replacement',
+        tabSpecs: 'Technical Specifications', tabReviews: 'Customer Reviews (128)', tabWarranty: 'Warranty & Delivery',
+        specDriverLbl: 'Driver Unit', specAncLbl: 'Noise Cancellation', specBatLbl: 'Battery Life',
+        specBtLbl: 'Bluetooth & Codecs', specChargeLbl: 'Fast Charging', specWeightLbl: 'Weight',
+        rev1: 'Completely blocks out Dhaka traffic and office noise. Delivered within 24 hours.',
+        rev2: 'Authentic sealed box with crystal-clear sound. Multipoint switching works effortlessly.',
+        rev3: 'Super comfortable even after 6 hours of work, and the battery lasts all week.',
+        war1: '• Every unit includes a 12-month official brand warranty and verified invoice.',
+        war2: '• 24-hour home delivery inside Dhaka (৳60) and 48-hour courier shipping nationwide.',
+        war3: '• Free 7-day replacement for any manufacturing defect.',
+        relatedTitle: 'Related Products',
+        footerBrand: 'Projukti Electronics', footerCopy: '© 2026 Projukti. All rights reserved.', footerAddr: 'Banani, Dhaka 1213 • support@projukti.bd',
+        cartTitle: 'Shopping Cart & Order', subtotalLabel: 'Subtotal', deliveryLabel: 'Delivery Fee', totalLabel: 'Total',
+        nameLabel: 'Full Name', phoneLabel: 'Phone Number', addrLabel: 'Delivery Address', payLabel: 'Payment Method',
+        payCod: 'Cash on Delivery (COD)', payBkash: 'bKash', payNagad: 'Nagad',
+        confirmOrderBtn: 'Confirm Order', orderSuccessTitle: 'Order Placed Successfully!',
+        orderSuccessDesc: 'Your order ID is #PRJ-2026-481. Our team will contact you shortly.',
+        continueShopBtn: 'Continue Shopping', emptyCartMsg: 'Your cart is empty.'
+      }
+    };
+
+    let currentLang = 'bn';
+    let detailQty = 1;
+    let selectedColor = { bn: 'ম্যাট ব্ল্যাক', en: 'Matte Black' };
+    let cart = [{ id: 'xm5', qty: 1 }];
+
+    function toBnDigits(str) {
+      const map = { '0':'০','1':'১','2':'২','3':'৩','4':'৪','5':'৫','6':'৬','7':'৭','8':'৮','9':'৯' };
+      return String(str).replace(/[0-9]/g, d => map[d]);
+    }
+    function formatPrice(num) {
+      const f = num.toLocaleString('en-US');
+      return currentLang === 'bn' ? '৳' + toBnDigits(f) : '৳' + f;
+    }
+    function formatNum(num) { return currentLang === 'bn' ? toBnDigits(num) : String(num); }
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const bnBtn = document.getElementById('lang-bn');
+      const enBtn = document.getElementById('lang-en');
+      bnBtn.className = lang === 'bn' ? 'px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change' : 'px-gutter-md py-gutter-xs rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      enBtn.className = lang === 'en' ? 'px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change' : 'px-gutter-md py-gutter-xs rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (I18N[lang][k]) el.textContent = I18N[lang][k];
+      });
+      document.querySelectorAll('[data-i18n-opt]').forEach(el => {
+        const k = el.getAttribute('data-i18n-opt');
+        if (I18N[lang][k]) el.textContent = I18N[lang][k];
+      });
+      document.getElementById('search-input').placeholder = I18N[lang].searchPlaceholder;
+      document.getElementById('selected-color-name').textContent = selectedColor[lang];
+      document.getElementById('detail-qty').textContent = formatNum(detailQty);
+      renderRelated();
+      renderCart();
+    }
+
+    function swapGallery(src, btn) {
+      document.getElementById('main-product-img').src = src;
+      document.querySelectorAll('.gallery-thumb').forEach(el => {
+        el.className = 'gallery-thumb border border-light-outline-variant rounded p-gutter-xs bg-light-surface-container-lowest overflow-hidden hover:border-light-primary';
+      });
+      btn.className = 'gallery-thumb border-2 border-light-primary rounded p-gutter-xs bg-light-surface-container-lowest overflow-hidden';
+    }
+
+    function selectColor(bnName, enName, btn) {
+      selectedColor = { bn: bnName, en: enName };
+      document.getElementById('selected-color-name').textContent = selectedColor[currentLang];
+      document.querySelectorAll('.color-chip').forEach(el => {
+        el.className = 'color-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary font-label text-label-md';
+      });
+      btn.className = 'color-chip px-gutter-md py-gutter-xs rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md';
+    }
+
+    function changeDetailQty(delta) {
+      detailQty = Math.max(1, detailQty + delta);
+      document.getElementById('detail-qty').textContent = formatNum(detailQty);
+    }
+
+    function addDetailToCart(openDrawer) {
+      const ex = cart.find(c => c.id === 'xm5');
+      if (ex) ex.qty += detailQty;
+      else cart.push({ id: 'xm5', qty: detailQty });
+      renderCart();
+      if (openDrawer) openCart();
+    }
+
+    function switchTab(tab) {
+      ['specs', 'reviews', 'warranty'].forEach(t => {
+        document.getElementById('panel-' + t).hidden = (t !== tab);
+        const btn = document.getElementById('tab-btn-' + t);
+        btn.setAttribute('aria-selected', String(t === tab));
+        btn.className = (t === tab)
+          ? 'px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+          : 'px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md';
+      });
+    }
+
+    function renderRelated() {
+      document.getElementById('related-grid').innerHTML = RELATED.map(p => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="${p.img}" alt="${p[currentLang].name}" class="w-full aspect-square object-cover rounded border border-light-outline-variant bg-light-surface-container-low" />
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">${p[currentLang].name}</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">${p[currentLang].short}</p>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm">${formatPrice(p.price)}</span>
+            <button type="button" onclick="addRelated('${p.id}')" class="bg-light-primary text-light-on-primary font-label text-label-md px-gutter-md py-gutter-xs rounded hover:bg-light-primary-container">
+              <span data-design-text-token="label-md">${I18N[currentLang].addToCart}</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function addRelated(id) {
+      const ex = cart.find(c => c.id === id);
+      if (ex) ex.qty += 1; else cart.push({ id, qty: 1 });
+      renderCart();
+    }
+
+    function updateQty(id, delta) {
+      const item = cart.find(c => c.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(c => c.id !== id);
+      renderCart();
+    }
+
+    function renderCart() {
+      const totalItems = cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById('cart-count-badge').textContent = formatNum(totalItems);
+      const listEl = document.getElementById('cart-items-list');
+      const checkoutEl = document.getElementById('checkout-section');
+      if (cart.length === 0) {
+        listEl.innerHTML = `<p class="font-body text-body-md text-light-on-surface-variant py-gutter-lg text-center">${I18N[currentLang].emptyCartMsg}</p>`;
+        checkoutEl.hidden = true;
+        return;
+      }
+      checkoutEl.hidden = false;
+      let subtotal = 0;
+      listEl.innerHTML = cart.map(item => {
+        const p = CATALOG_ITEMS[item.id];
+        subtotal += p.price * item.qty;
+        return `
+          <div class="flex items-center gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-sm">
+            <img src="${p.img}" alt="${p[currentLang]}" class="w-16 h-16 object-cover rounded border border-light-outline-variant shrink-0" />
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <p class="font-headline text-label-lg text-light-on-surface">${p[currentLang]}</p>
+              <p class="font-headline text-label-md text-light-primary tabular-nums">${formatPrice(p.price)}</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <button type="button" onclick="updateQty('${item.id}', -1)" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest">−</button>
+              <span class="w-6 text-center font-mono text-mono-sm tabular-nums">${formatNum(item.qty)}</span>
+              <button type="button" onclick="updateQty('${item.id}', 1)" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      document.getElementById('cart-subtotal').textContent = formatPrice(subtotal);
+      document.getElementById('cart-delivery').textContent = formatPrice(60);
+      document.getElementById('cart-total').textContent = formatPrice(subtotal + 60);
+    }
+
+    function openCart() { document.getElementById('order-success').hidden = true; renderCart(); document.getElementById('cart-drawer').hidden = false; }
+    function closeCart() { document.getElementById('cart-drawer').hidden = true; }
+    function submitOrder(e) { e.preventDefault(); cart = []; renderCart(); document.getElementById('checkout-section').hidden = true; document.getElementById('order-success').hidden = false; }
+    function resetAfterOrder() { document.getElementById('order-form').reset(); document.getElementById('order-success').hidden = true; closeCart(); }
+
+    renderRelated();
+    renderCart();
+  </script>
+
+
+</body></html>
